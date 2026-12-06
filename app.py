@@ -46,7 +46,7 @@ with st.sidebar:
     st.markdown("---")
     st.markdown("**Điều hướng**")
     st.page_link("app.py", label="Trang chủ", icon="🏠")
-    st.page_link("pages/1_Kham_pha_ban_than.py", label="Khám phá bản thân", icon="🪞")
+    st.page_link("pages/1_Kham_pha_ban_than.py", label="Khám phá bản thân", icon="🤓")
     st.page_link("pages/2_Tu_van_AI.py", label="Tư vấn AI", icon="🤖")
     st.page_link("pages/3_Kham_pha_nganh.py", label="Khám phá ngành", icon="🧩")
     st.page_link("pages/4_Bao_cao.py", label="Báo cáo cá nhân", icon="📊")
