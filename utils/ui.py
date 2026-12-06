@@ -11,8 +11,18 @@ def apply_theme():
     }
 
     /* Nền tổng thể */
-    .stApp {
-        background: #EAF3FF;
+    html,
+    body,
+    .stApp,
+    [data-testid="stAppViewContainer"],
+    [data-testid="stMain"],
+    [data-testid="stMainBlockContainer"] {
+        background-color: #DCEBFA !important;
+    }
+
+    /* Giữ nội dung chính trong suốt để nhìn thấy nền */
+    [data-testid="stMainBlockContainer"] {
+        background: transparent !important;
     }
 
     /* Sidebar */
