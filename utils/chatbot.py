@@ -74,12 +74,8 @@ def ask_gemini(history, user_message):
         return "Mình chưa tạo được câu trả lời. Bạn thử diễn đạt lại nhé."
 
     except Exception as exc:
-    from google.genai import errors
-
-    if isinstance(exc, errors.APIError):
         return (
-            f"Lỗi Gemini API: HTTP {exc.code}\n"
-            f"Chi tiết: {exc.message}"
+            "Mình chưa kết nối được với dịch vụ AI. "
+            "Bạn hãy kiểm tra API key, quyền sử dụng API và thử lại. "
+            f"Mã lỗi: {type(exc).__name__}"
         )
-
-    return f"Lỗi kết nối: {type(exc).__name__}"
