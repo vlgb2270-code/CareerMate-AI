@@ -14,7 +14,7 @@ st.write("")
 section_title("Bắt đầu hành trình khám phá", "Chọn một khu vực để tiếp tục")
 c1, c2, c3 = st.columns(3)
 with c1:
-    st.markdown('<div class="feature-card"><div class="feature-icon">🪞</div><h3>Khám phá bản thân</h3><p>Trả lời khảo sát ngắn về sở thích, thế mạnh và cách học tập.</p></div>', unsafe_allow_html=True)
+    st.markdown('<div class="feature-card"><div class="feature-icon">🤓</div><h3>Khám phá bản thân</h3><p>Trả lời khảo sát ngắn về sở thích, thế mạnh và cách học tập.</p></div>', unsafe_allow_html=True)
     st.page_link("pages/1_Kham_pha_ban_than.py", label="Làm khảo sát →")
 with c2:
     st.markdown('<div class="feature-card"><div class="feature-icon">🤖</div><h3>Trò chuyện với AI</h3><p>Đặt câu hỏi, nhận gợi ý và yêu cầu AI giải thích lý do.</p></div>', unsafe_allow_html=True)
